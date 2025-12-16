@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Monitoring Suhu Air</title>
+  <link rel="stylesheet" href="senud.css">
+</head>
+<body>
+   <div id="notif"></div>
+   <h1>Monitoring Kualitas Air</h1>
+   
+
+  <div class="card-container">
+
+    <div class="card">
+      <h2>pH Air</h2>
+      <div class="nilai" id="nilaiPH">Loading...</div>
+    </div>
+
+    <div class="card">
+      <h2>Suhu Air</h2>
+      <div class="nilai" id="nilaiSuhu">Loading...</div>
+    </div>
+
+    <div class="card">
+      <h2>DO Air</h2>
+      <div class="nilai" id="nilaiDO">Loading...</div>
+    </div>
+
+    <div class="charts-row">
+      
+
+      <div class="chart-box">
+        <h3>Grafik pH</h3>
+        <canvas id="chartPH"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Grafik Suhu</h3>
+        <canvas id="chartSuhu"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Grafik DO</h3>
+        <canvas id="chartDO"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Firebase  -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+  <!-- Chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <script src="senud.js"></script>
+
+</body>
+</html>
